@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 .space {
-  margin-bottom: 30px;
+  margin: 10px;
 }
 button {
   background: blue;
@@ -10,26 +10,61 @@ button {
   margin: 10px;
   cursor: pointer;
 }
+.container {
+  color: white;
+  padding: 10px 20px;
+  border: #e07811;
+  margin: 10px;
+}
+#searchBar {
+  display: block;
+  margin: 10PX;
+}
+.searchContainer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+#searchForm {
+  position: relative;
+}
+#searchSuggestions {
+  position: absolute;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: white;
+  border: 1px solid #ccc;
+}
 .test {
   color: red;
   font-family: 'Roboto', sans-serif;
   font-size: 48px
 }
+p {
+  font-family: 'Roboto', sans-serif;
+}
+.externalLink {
+  color: #0066cc;
+}
+.internalLink {
+  color: black
+}
 a {
-    color: #0066cc;
-    text-decoration: none;
-    font-weight: bold;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 a:hover {
-    color: #004499;
-    text-decoration: underline;
+  color: #004499;
+  text-decoration: underline;
 }
 
 a:visited {
-    color: #663399;
+  color: #663399;
 }
 
 a:active {
-    color: #b8b5b2;
+  color: #b8b5b2;
 }

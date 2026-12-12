@@ -1,2 +1,2 @@
 # ham.eat.com
-this is a person website I am working on
+this is a personal website I am working on
