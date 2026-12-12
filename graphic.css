@@ -2,14 +2,6 @@
 .space {
   margin: 10px;
 }
-button {
-  background: blue;
-  color: white;
-  padding: 10px 20px;
-  border: none;
-  margin: 10px;
-  cursor: pointer;
-}
 .container {
   color: white;
   padding: 10px 20px;
@@ -50,6 +42,9 @@ p {
 }
 .internalLink {
   color: black
+}
+.downLoadLink {
+  color: rgb(103, 124, 56);
 }
 a {
   text-decoration: none;
