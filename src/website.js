@@ -7,7 +7,7 @@ const pages = [
   {name: "About Me", url: "./pages/about.html"},
   { name: "What I'm working on", url: "./pages/currently.html" },
   { name: "Games", url: "./pages/games.html" },
-  { name: "Scratch Clicker", url: "./pages/scratch_clicker.html"}
+  { name: "Scratch Clicker", url: "./pages/games/scratch_clicker.html"}
 ];
 
 searchBar.addEventListener("input", function () {
@@ -48,7 +48,7 @@ searchForm.addEventListener("submit", function (event) {
     window.location.href = "./pages/games.html";
   } 
   else if (query.includes("Scratch Clicker")) {
-    window.location.href = "./pages/scratch_clicker.ktml";
+    window.location.href = "./pages/games/scratch_clicker.html";
   }
   else {
     searchMessage.textContent = "No matching page found.";
