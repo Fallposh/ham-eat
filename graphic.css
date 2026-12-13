@@ -34,7 +34,7 @@
   font-family: 'Roboto', sans-serif;
   font-size: 48px
 }
-p {
+body {
   font-family: 'Roboto', sans-serif;
 }
 .externalLink {
@@ -55,11 +55,12 @@ a:hover {
   color: #004499;
   text-decoration: underline;
 }
-
-a:visited {
-  color: #663399;
-}
-
 a:active {
   color: #b8b5b2;
+}
+.scratchGame {
+  width: 485px;
+  max-width: 100%;
+  aspect-ratio: 485 / 402;
+  border: none;
 }
