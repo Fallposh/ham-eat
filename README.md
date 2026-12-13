@@ -1,7 +1,8 @@
 # ham.eat.com
-this is a personal website I am working on
+Personal website
 =====================
+This is my personal website
 Uses:
 - a place for my games and music
-- for learning web dev
+- for learning HTML and CSS
 - personal portfolio 
