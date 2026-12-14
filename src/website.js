@@ -4,10 +4,11 @@ const searchMessage = document.getElementById("searchMessage");
 const searchSuggestions = document.getElementById("searchSuggestions");
 
 const pages = [
-  {name: "About Me", url: "./pages/about.html"},
+  { name: "About Me", url: "./pages/about.html"},
   { name: "What I'm working on", url: "./pages/currently.html" },
   { name: "Games", url: "./pages/games.html" },
-  { name: "Scratch Clicker", url: "./pages/games/scratch_clicker.html"}
+  { name: "Scratch Clicker", url: "./pages/games/scratch_clicker.html"},
+  { name: "Project PRPG", url: "./page/games/PRPG.html"}
 ];
 
 searchBar.addEventListener("input", function () {
@@ -34,22 +35,17 @@ searchBar.addEventListener("input", function () {
 });
 
 searchForm.addEventListener("submit", function (event) {
-  event.preventDefault();
+  event.preventEvent();
+  const query = searchBar.value.trim().toLower().toLowerCase();
 
-  const query = searchBar.value.toLowerCase();
+  const match = pages.find(function (page) {
+    const name = page.name.toLowerCase();
+    return name.includes(query) || query.includes(name);
+  });
 
-  if (query.includes("about")) {
-    window.location.href = "./pages/about.html";
+  if (match) {
+    window.location.href = match.url;
   } 
-  else if (query.includes("working")) {
-    window.location.href = "./pages/currently.html";
-  } 
-  else if (query.includes("game")) {
-    window.location.href = "./pages/games.html";
-  } 
-  else if (query.includes("Scratch Clicker")) {
-    window.location.href = "./pages/games/scratch_clicker.html";
-  }
   else {
     searchMessage.textContent = "No matching page found.";
   }
