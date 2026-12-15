@@ -8,11 +8,21 @@
 footer {
   font-size: 10px;
 }
+#indexLine {
+  position: absolute;
+  width: 2px;
+  height: 600px;
+  border-left: 2px solid #ccc;
+  left: 200px;
+  top: 90px;
+}
 .container {
-  color: white;
-  padding: 10px 20px;
   border: #e07811;
   margin: 10px;
+}
+.otherSide {
+  left: 230px;
+  position: absolute;
 }
 #searchBar {
   display: block;
@@ -20,7 +30,6 @@ footer {
 }
 .searchContainer {
   display: flex;
-  justify-content: center;
   align-items: flex-start;
 }
 #searchForm {

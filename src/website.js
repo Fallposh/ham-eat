@@ -6,9 +6,10 @@ const searchSuggestions = document.getElementById("searchSuggestions");
 const pages = [
   { name: "About Me", url: "./pages/about.html"},
   { name: "What I'm working on", url: "./pages/currently.html" },
+  { name: "Archives", url: "./pages/archive.html"},
   { name: "Games", url: "./pages/games.html" },
   { name: "Scratch Clicker", url: "./pages/games/scratch_clicker.html"},
-  { name: "Project PRPG", url: "./page/games/PRPG.html"}
+  { name: "Project PRPG", url: "./pages/games/PRPG.html"}
 ];
 
 searchBar.addEventListener("input", function () {
@@ -35,8 +36,8 @@ searchBar.addEventListener("input", function () {
 });
 
 searchForm.addEventListener("submit", function (event) {
-  event.preventEvent();
-  const query = searchBar.value.trim().toLower().toLowerCase();
+  event.preventDefault();
+  const query = searchBar.value.trim().toLowerCase();
 
   const match = pages.find(function (page) {
     const name = page.name.toLowerCase();
