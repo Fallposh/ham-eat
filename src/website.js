@@ -9,7 +9,8 @@ const pages = [
   { name: "Archives", url: "./pages/archive.html"},
   { name: "Games", url: "./pages/games.html" },
   { name: "Scratch Clicker", url: "./pages/games/scratch_clicker.html"},
-  { name: "Project PRPG", url: "./pages/games/PRPG.html"}
+  { name: "Project PRPG", url: "./pages/games/PRPG.html"},
+  { name: "Play Project PRPG", url: "./pages/games/playPRPG.html"}
 ];
 
 searchBar.addEventListener("input", function () {
