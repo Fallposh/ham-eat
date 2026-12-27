@@ -6,6 +6,7 @@ const searchSuggestions = document.getElementById("searchSuggestions");
 const pages = [
   {name: "About Me", url: "./pages/about.html"},
   { name: "Music", url: "./pages/music.html" },
+  { name: "The Ham Logs", url: "./pages/hamLogs.html"},
   { name: "PRPG ost", url: "./pages/musicPages/PRPGost.html" },
   { name: "Archives", url: "./pages/archive.html" }, 
   { name: "Games", url: "./pages/games.html" },
